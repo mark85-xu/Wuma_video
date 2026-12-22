@@ -1,5 +1,16 @@
 # 午马品牌宣传片
 
+## [日光写午，骏马成形 · v5.0.0](https://github.com/mark85-xu/Wuma_video/releases/tag/v5.0.0)
+
+35 秒，24 帧/秒。沿用自然描线和日光写「午」的开场。实拍马群从河岸奔来，领马冲出逆光中的扬尘，一道光沿着马背和鬃毛带出「马」的起笔。中文归位后，英文「wuma」淡入，最后定格为白底原标志。
+
+马群实拍来自 Pexels，依据 [Pexels 许可](https://www.pexels.com/license/) 剪辑、调色并合成。迎面镜头由 [Mehmet Turgut Kirkgoz](https://www.pexels.com/video/a-herd-of-horses-running-through-the-dirt-18114813/) 拍摄，原片为 1080p。逆光侧面镜头由 [Zeynep Sude Emek](https://www.pexels.com/video/a-group-of-horses-running-in-the-desert-at-sunset-27979821/) 拍摄，原片为 4K。4K 版的迎面镜头由 1080p 等比放大。
+
+| 下载 | 分辨率 | 文件大小 |
+| --- | --- | ---: |
+| [1080p 高清版](https://github.com/mark85-xu/Wuma_video/releases/download/v5.0.0/WUMA-v5-1080p.mp4) | 1920 × 1080 | 34.5 MiB |
+| [4K 超高清版](https://github.com/mark85-xu/Wuma_video/releases/download/v5.0.0/WUMA-v5-4K.mp4) | 3840 × 2160 | 80.8 MiB |
+
 ## [日中见午，跃马成形 · v4.0.0](https://github.com/mark85-xu/Wuma_video/releases/tag/v4.0.0)
 
 35 秒。保留第三版前 22 秒的自然描线镜头。正午的阳光逐笔写出「午」，字形沿弧线移入标志左侧。马群驰过草原，领马跃起，在逆光中化为右侧的「马」。最后，「午」「马」和「wuma」在玉面上同步刻成。奔马采用三维动画。
